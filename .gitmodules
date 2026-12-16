@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/cyplessen/cyplessen.r-universe.dev
 	branch = HEAD
+[submodule "metaMultiverse"]
+	path = metaMultiverse
+	url = https://github.com/cyplessen/metaMultiverse
 [submodule "scaleoverlap"]
 	path = scaleoverlap
 	url = https://github.com/cyplessen/scaleoverlap
